@@ -38,9 +38,9 @@ Sl.No |Objectives
 Objectives     |Sorting of objects|User Friendly|Safety|Cost Efficient| Total |
 -|-|-|-|-|-|
 Sorting of objects| ****              |  1           |  1    |       1       |      3 |
-User Friendly  | 0             |  ****           |  0    |    0          |     0  |
-Safety         |    0           |    1         |  ****    |      1        |     2  |
-Cost Efficient |    0           |     1        |  0    |       ****       | 1      |
+User Friendly     | 0             |  ****           |  0    |    0          |     0  |
+Safety            |    0           |    1         |  ****    |      1        |     2  |
+Cost Efficient    |    0           |     1        |  0    |       ****       | 1      |
 
 Rank the objectives in order of decreasing value of importance and the list is
 
