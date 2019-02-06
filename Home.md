@@ -6,13 +6,16 @@
 3.How efficient should the machine be?                        |**Establish client's objectives**
 4.What other features are expected?                           |
 5.On what characteristics of the object sorting is to be done?|
-6.How many colours of objects need to be sorted?              |
+6.How many colors of objects need to be sorted?              |
 7.What is the minimum size of object need to be sorted?       |**Identify constraints**
 8.How many different shapes of objects need to be sorted?     | 
 9.How should the sorting machine interact with the user?      |
 10.What is the benefit of machine to user?                    |**Establish functions**
 11.What kind of safety is expected?                           |
 
+
+
+## Information through basic survey and customer requirements and arrive at requirements.
 
 
 
@@ -24,7 +27,7 @@
 4.Based on the cost of completing the product      |The cost of the machine should lie within the range of 
 5.Tendency to sort the objects based on the colour |The machine should the objects of two colours
 
-
+## Clients objectives
 
 Sl.No |Objectives
 -|-
@@ -33,7 +36,9 @@ Sl.No |Objectives
 03    |Machine should be user_friendly like convenient,user should be free to choose sorting option.
 04    |Machine should be made safe like use of non_toxic material,comparted.
 
+##  Pair-wise Comparison Chart
 
+_Priority among various objectives is set through a technique called Pairwise Comparision Chart_
 
 Objectives     |Sorting of objects|User Friendly|Safety|Cost Efficient| Total |
 -|-|-|-|-|-|
@@ -42,7 +47,7 @@ User Friendly     | 0             |  ****           |  0    |    0          |   
 Safety            |    0           |    1         |  ****    |      1        |     2  |
 Cost Efficient    |    0           |     1        |  0    |       ****       | 1      |
 
-Rank the objectives in order of decreasing value of importance and the list is
+_Rank the objectives in order of decreasing value of importance and the list is_
 
 1.The machine should make the  proper sorting of objects. 
 
