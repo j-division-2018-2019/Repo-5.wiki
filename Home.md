@@ -35,15 +35,22 @@ Sl.No |Objectives
 
 
 
-Objectives     |Sorting of toys|User Friendly|Safety|Cost Efficient| Total |
+Objectives     |Sorting of objects|User Friendly|Safety|Cost Efficient| Total |
 -|-|-|-|-|-|
-Sorting of toys| ****              |  1           |  1    |       1       |      3 |
+Sorting of objects| ****              |  1           |  1    |       1       |      3 |
 User Friendly  | 0             |  ****           |  0    |    0          |     0  |
 Safety         |    0           |    1         |  ****    |      1        |     2  |
 Cost Efficient |    0           |     1        |  0    |       ****       | 1      |
 
+Rank the objectives in order of decreasing value of importance and the list is
 
+1.The machine should make the  proper sorting of objects. 
 
+2.The machine should take the safety into the accordance.
+
+3.The machine should be cost efficient.
+
+4.The machine should be user friendly.
 
 
 
