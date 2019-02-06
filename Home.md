@@ -24,6 +24,17 @@
 4.Based on the cost of completing the product      |The cost of the machine should lie within the range of 
 5.Tendency to sort the objects based on the colour |The machine should the objects of two colours
 
+
+
+Sl.No |Objectives
+-|-
+01    |Machine should sort the objects with respect to shape,size and colour.
+02    |Machine should be affordable like less maintenance,less initial cost.
+03    |Machine should be user_friendly like convenient,user should be free to choose sorting option.
+04    |Machine should be made safe like use of non_toxic material,comparted.
+
+
+
 Objectives     |Sorting of toys|User Friendly|Safety|Cost Efficient| Total |
 -|-|-|-|-|-|
 Sorting of toys| ****              |  1           |  1    |       1       |      3 |
