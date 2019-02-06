@@ -12,3 +12,31 @@
 9.How should the sorting machine interact with the user?      |
 10.What is the benefit of machine to user?                    |**Establish functions**
 11.What kind of safety is expected?                           |
+
+
+
+
+   Observation and from  Lit.Survey                |           Requirements
+-|-
+1.What kind of objects  should be sorted           |The object to be sorted need to be solid
+2.What type of objects should be sorted            |The shape of the object should be either triangle or square 
+3.The machine should be portable                   |The weight of the machine should be 10 kg
+4.Based on the cost of completing the product      |The cost of the machine should lie within the range of 
+5.Tendency to sort the objects based on the colour |The machine should the objects of two colours
+
+Objectives     |Sorting of toys|User Friendly|Safety|Cost Efficient| Total |
+-|-|-|-|-|-|
+Sorting of toys| ****              |  1           |  1    |       1       |      3 |
+User Friendly  | 0             |  ****           |  0    |    0          |     0  |
+Safety         |    0           |    1         |  ****    |      1        |     2  |
+Cost Efficient |    0           |     1        |  0    |       ****       | 1      |
+
+
+
+
+
+
+
+
+
+
