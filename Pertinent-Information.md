@@ -29,4 +29,18 @@ There are many types of sorting machines and sortation systems for various appli
 Rice color sorting machine, also named rice colour sorter, separates rice grains according to color differences in raw rice arising from anomalies like bits of stone, bad rice, black rice, half-husked rice, etc. A high-resolution CCD optical sensor drives a mechanical sorter to separate different granular materials, automatically sorting heterochromatic particles out of the batch of raw rice; removing such impurities in this process improves the quality of the rice.
 
 
-![tomato sorting machine](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCr-GD2ow8uBfmBlFeRI5UYNChv0t9LhNS36ii7Al75UsREbfx)
+## Tomato sorting machine
+
+
+![](http://bbctechnologies.com/wordpress/wp-content/uploads/2014/03/mira-tomato-2.jpg)
+
+
+TOMRA’s tomato sorting machines detect and remove off-color, rot, mold, yellow shoulder, sunburn, breakers under and oversize removal and all types of foreign material such as animal matter, metal, cotton stalks, plastic, stones, glass, wood etc.
+For peeled tomatoes TOMRA offers the above as well as peel and tag detection and removal. Removal of broken fruit is also possible.
+BENEFITS OF TOMRA'S TOMATO SORTING MACHINES
+Increased yield
+Reduced labor requirements
+Increased throughput
+Consistent quality
+
+Note Sorting Machine
