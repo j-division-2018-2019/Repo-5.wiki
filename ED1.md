@@ -6,7 +6,9 @@ The revised Problem defination need to make clear of what is **must** in a desig
 ****optional feature**** in a design?
 
 In order to understand what client wants the designer needs to do the following
+
 1.Ask questions.
+
 2.Brain storming.
 
 Asking question is an integral part of the entire information and helps designer too understand client's need in a better way.Answers to the below questions helps the client's objectives,identify constraints and establishing functions in the initial phase of design. 
