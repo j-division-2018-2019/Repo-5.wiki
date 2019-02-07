@@ -1,4 +1,4 @@
-**Sorting Machine**
+# Sorting Machine
 
 SL.NO| Name             |USN           |Phone        |Guide        |
 -|-|-|-|-|
