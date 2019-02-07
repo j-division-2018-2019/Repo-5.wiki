@@ -85,7 +85,7 @@ Problem definition version 1.3
 
 3.The components of the machine should be covered in a hard case so that there is no danger of exposure.  
 
- The machine should be user-friendly the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 in a minute.
+ The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.
 
 
 
