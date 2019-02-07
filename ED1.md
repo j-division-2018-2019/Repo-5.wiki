@@ -23,7 +23,6 @@ Asking question is an integral part of the entire information and helps designer
 1.What kind of material is to be sorted?                      |
 2.What age group of people will use the machine?              |
 3.How much of efficiency do you expect?                       |**Establish client's objectives**
-4.                                                            |
 5.On what characteristics of the object sorting is to be done?|
 6.How many colors of objects are to be sorted?                |
 7.What is the minimum size of object to be sorted?            |**Identify constraints**
