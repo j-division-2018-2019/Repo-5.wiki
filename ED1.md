@@ -23,6 +23,7 @@ Asking question is an integral part of the entire information and helps designer
 1.What kind of material is to be sorted?                      |
 2.What age group of people will use the machine?              |
 3.How much of efficiency do you expect?                       |**Establish client's objectives**
+4.How machine should be,manual or automatic?
 5.On what characteristics of the object sorting is to be done?|
 6.How many colors of objects are to be sorted?                |
 7.What is the minimum size of object to be sorted?            |**Identify constraints**
@@ -94,14 +95,14 @@ Problem definition version 1.2
 The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute should be 5.
 
 ****Identify functions****
- 
-Problem definition version 1.3
 
 1.It should allow the to choose from different options including automatic or manual.
 
 2.At least 5 objects should be sorted in a minute.
 
 3.The components of the machine should be covered in a hard case so that there is no danger of exposure.  
+
+Problem definition version 1.3
 
  The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.
 
