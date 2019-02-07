@@ -18,19 +18,19 @@ Asking question is an integral part of the entire information and helps designer
 
 
 
-**Questions such as**                                         |**This question helps the designer to**
--|-
-1.What kind of material is to be sorted?                      |
-2.What age group of people will use the machine?              |
-3.How much of efficiency do you expect?                       |**Establish client's objectives**
-4.How machine should be,manual or automatic?
-5.On what characteristics of the object sorting is to be done?|
-6.How many colors of objects are to be sorted?                |
-7.What is the minimum size of object to be sorted?            |**Identify constraints**
-8.How many different shapes of objects need to be sorted?     | 
-9.How should the sorting machine interact with the user?      |
-10.How many objects are to be sorted in a given time?         |**Establish functions**
-11.What kind of safety is expected?                           |
+**Questions such as**|Answers|**This question helps the designer to**
+-|-|-
+1.What kind of material is to be sorted?|Solid toys and balls |
+2.What age group of people will use the machine?| 30-40 year  |
+3.How much of efficiency do you expect? |Sorting should be fast|**Establish client's objectives**
+4.How machine should be,manual or automatic?|Automatic        |
+5.On what characteristics of the object sorting is to be done?|Shape,size and color|
+6.How many colors of objects are to be sorted?|    Three      |
+7.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30g|**Identify constraints**
+8.How many different shapes of objects need to be sorted?|Two | 
+9.How should the sorting machine interact with the user?|It should have necessary option to choose|
+10.How many objects are to be sorted in a given time?|Atleast 5 balls in a minute|**Establish functions**
+11.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
 
 
 
