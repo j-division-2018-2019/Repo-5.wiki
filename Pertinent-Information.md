@@ -26,5 +26,7 @@ There are many types of sorting machines and sortation systems for various appli
 
 ![Rice sorter](http://www.chinacolorsort.com/upload/image/20181023/20181023153953355335.jpg)
 
-Sorting of rice grains is based on color,milky white rice,broken rice and other impurities.
+Rice color sorting machine, also named rice colour sorter, separates rice grains according to color differences in raw rice arising from anomalies like bits of stone, bad rice, black rice, half-husked rice, etc. A high-resolution CCD optical sensor drives a mechanical sorter to separate different granular materials, automatically sorting heterochromatic particles out of the batch of raw rice; removing such impurities in this process improves the quality of the rice.
 
+
+![tomato sorting machine](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCr-GD2ow8uBfmBlFeRI5UYNChv0t9LhNS36ii7Al75UsREbfx)
