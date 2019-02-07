@@ -43,13 +43,21 @@ Now you can demand for more quality output in our X sort series color sorters. T
 # Components 🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️
 
 1.Arduino UNO 2560.
+
 2.Led Lights.
+
 3.Wires (Male to Female, Female to Female).
+
 4.IR Sensor.
+
 4.Breadboard.
+
 6.Adapter.
+
 7.USB Connectors.
+
 8.Stepper Motor with Drivers.
+
 9.Potentiometer 10K
 
 Sl.No|Component Name|Mechanism|Link
@@ -59,11 +67,10 @@ Sl.No|Component Name|Mechanism|Link
 3.|60 or 30 RPM DC motor|Used convert electrical energy to mechanical energy at required speed|
 4.|2 Channel relay|it controls the system by low power signal |https://www.youtube.com/watch?v=PwF_IoEzEQ8
 5.|Bread-Board 440pts|A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows |https://www.techwalla.com/articles/the-functions-of-a-breadboard
-6.|Toy servo SG90| |
-7.|Stepper motor with driver ULN2003|It is the main component that gives the output by giving the corresponding codes of the input | 
+6.|Toy servo SG90|It uses feedback position to control its multiple servo motors|
+7.|Stepper motor with driver ULN2003|It is the main component that gives the output by giving the corresponding codes of the input | https://www.youtube.com/watch?v=CE9G9uoYApI
 8.|Jumper wire Male to female and female to female|Used to connect the Arduino with the Relay and Breadboards |
 9.|12V 2A adapter| It is used for the functioning and powering the Arduino Mega 2560|
-10.|7805 IC| |
 
 
 ## References :
