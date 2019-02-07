@@ -3,14 +3,14 @@
 -|-
 1.What kind of material is to be sorted?                      |
 2.What age group of people will use the machine?              |
-3.How efficient should the machine be?                        |**Establish client's objectives**
+3.How much of efficiency do you expect?                       |**Establish client's objectives**
 4.What other features are expected?                           |
 5.On what characteristics of the object sorting is to be done?|
-6.How many colors of objects need to be sorted?              |
-7.What is the minimum size of object need to be sorted?       |**Identify constraints**
+6.How many colors of objects are to be sorted?                |
+7.What is the minimum size of object to be sorted?            |**Identify constraints**
 8.How many different shapes of objects need to be sorted?     | 
 9.How should the sorting machine interact with the user?      |
-10.What is the benefit of machine to user?                    |**Establish functions**
+10.How many objects are to be sorted in a given time?         |**Establish functions**
 11.What kind of safety is expected?                           |
 
 
@@ -21,24 +21,24 @@
 
    Observation and from  Lit.Survey                |           Requirements
 -|-
-1.What kind of objects  should be sorted           |The object to be sorted need to be solid
+1.What kind of objects  should be sorted           |The object to be sorted should to be solid
 2.What type of objects should be sorted            |The shape of the object should be either triangle or square 
 3.The machine should be portable                   |The weight of the machine should be 10 kg
-4.Based on the cost of completing the product      |The cost of the machine should lie within the range of 
-5.Tendency to sort the objects based on the colour |The machine should the objects of two colours
+4.What should be the cost of completing the product|The cost of the machine should lie within the range of 
+5.Tendency to sort the objects based on the colour |The machine should sort objects of two colours
 
 ## Clients objectives
 
 Sl.No |Objectives
 -|-
 01    |Machine should sort the objects with respect to shape,size and colour.
-02    |Machine should be affordable like less maintenance,less initial cost.
-03    |Machine should be user_friendly like convenient,user should be free to choose sorting option.
-04    |Machine should be made safe like use of non_toxic material,comparted.
+02    |Machine should be affordable i.e(less maintenance,less initial cost).
+03    |Machine should be user friendly i.e(convenient,user should be free to choose sorting option).
+04    |Machine should be made safe i.e(use of non-toxic material,comparted).
 
 ##  Pair-wise Comparison Chart
 
-_Priority among various objectives is set through a technique called Pairwise Comparision Chart_
+_Priority among various objectives is set through a technique called Pairwise Comparison Chart_
 
 Objectives     |Sorting of objects|User Friendly|Safety|Cost Efficient| Total |
 -|-|-|-|-|-|
@@ -52,7 +52,7 @@ _Rank the objectives in order of decreasing value of importance and the list is_
 
 1.The machine should make the  proper sorting of objects. 
 
-2.The machine should take the safety into the accordance.
+2.The machine should take the safety into accordance.
 
 3.The machine should be cost efficient.
 
@@ -66,20 +66,20 @@ The machine should be designed in such a way that it should sort the objects tak
 
 ****Identify constraints****
 
-1.The machine should sort the objects with respect to the shape.
+1.The machine should sort the objects with respect to shape.
 2.The machine should sort the objects in accordance with the colour.
-3.The number of objects the machine sorts in a minute.
+3.The number of objects the machine sorts in a minute must at least be 5.
 
 ****Identify functions****
 
 Problem definition version 1.2
 
-The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute[5].
+The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute should be 5.
 
  
 Problem definition version 1.3
 
- The machine should be user-friendly the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine.
+ The machine should be user-friendly the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 in a minute.
 
 
 
