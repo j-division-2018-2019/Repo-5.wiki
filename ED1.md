@@ -67,17 +67,23 @@ The machine should be designed in such a way that it should sort the objects tak
 ****Identify constraints****
 
 1.The machine should sort the objects with respect to shape.
+
 2.The machine should sort the objects in accordance with the colour.
+
 3.The number of objects the machine sorts in a minute must at least be 5.
 
-****Identify functions****
-
 Problem definition version 1.2
-
 The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute should be 5.
 
+****Identify functions****
  
 Problem definition version 1.3
+
+1.It should allow the to choose from different options including automatic or manual.
+
+2.At least 5 objects should be sorted in a minute.
+
+3.The components of the machine should be covered in a hard case so that there is no danger of exposure.  
 
  The machine should be user-friendly the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 in a minute.
 
