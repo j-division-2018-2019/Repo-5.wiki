@@ -68,11 +68,17 @@ Sl.No|Component Name|Mechanism|Link
 
 ## References :
 [1] https://en.wikipedia.org/wiki/Rice_color_sorting_machine
+
 [2] https://www.tomra.com/en/sorting/food/your-produce/vegetables/tomatoes
+
 [3] https://littlebits.com/blog/community-hall-of-fame-pick-magical-marble-sorting-machine/
+
 [4] http://orangesorter.com/product/X-SORT-S-SERIES
+
 ## Credits(youtube):
-1.https://www.youtube.com/watch?v=j4RWJTs0QCk 
+1. https://www.youtube.com/watch?v=j4RWJTs0QCk 
+
 2. https://youtu.be/vDt3tzTV01U
+
 3. https://youtu.be/o9HKdhkOvLY
 
