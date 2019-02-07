@@ -1,3 +1,20 @@
+**Phase 1 : Problem definition**
+
+
+ The phase of Engineering Design has Clients need statement as input from which design objectives, matrics and constraints has be derived resulting to revised problem defination.
+The revised Problem defination need to make clear of what is **must** in a design? What is **should**? and what is an  
+****optional feature**** in a design?
+
+In order to understand what client wants the designer needs to do the following
+1.Ask questions.
+2.Brain storming.
+
+Asking question is an integral part of the entire information and helps designer too understand client's need in a better way.Answers to the below questions helps the client's objectives,identify constraints and establishing functions in the initial phase of design. 
+
+
+
+
+
 
 **Questions such as**                                         |**This question helps the designer to**
 -|-
