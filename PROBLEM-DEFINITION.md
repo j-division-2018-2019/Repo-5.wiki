@@ -21,18 +21,18 @@ Asking question is an integral part of the entire information and helps designer
 **Questions such as**|Answers|**This question helps the designer to**
 -|-|-
 1.What kind of material is to be sorted?|Solid toys and balls |
-2.|   |
-3.How much of efficiency do you expect? |Sorting should be fast|**Establish client's objectives**
-4.How machine should be,manual or automatic?|Automatic        |
+2.What should be the cost of completing the project?|3000-rs to 4000-rs   |
+3.How much of efficiency do you expect? ||**Establish client's objectives**
+4.Should the machine be,manual or automatic?| Manual       |
 5.On what characteristics of the object sorting is to be done?|Shape,size and color|
 6.How many colors of objects are to be sorted?|    Two |
-7.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30g|**Identify constraints**
+7.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30-g|**Identify constraints**
 8.How many different shapes of objects need to be sorted?|Two | 
 9.How should the sorting machine interact with the user?|It should have necessary option to choose|
 10.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
 11.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
 12.How long should the machine work continuously?|2 Hours
-
+13.Should the machine give indication after sorting?|Yes
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -98,9 +98,9 @@ The machine should sort the objects in accordance with the shape[triangle,square
 
 ****Identify functions****
 
-1.It should allow  to choose from different options including automatic or manual.
+1.It should allow  to choose from different options like sorting according to shape and size.
 
-2.The machine should sort the objects  with respect to shape ,size and colour.
+2.The machine should give indication after sorting.
 
 3.The components of the machine should be covered in a hard case so that there is no danger of exposure.
   
