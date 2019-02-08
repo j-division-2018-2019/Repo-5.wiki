@@ -118,6 +118,6 @@ Problem definition version 1.3
 ## Problem defination
 
 
-The machine should be designed in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute should be 5.
-The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.
+The machine should be designed in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the machine should notify the user through a buzzer.
+The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size.
 
