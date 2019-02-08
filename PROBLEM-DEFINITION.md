@@ -50,8 +50,8 @@ Asking question is an integral part of the entire information and helps designer
 
 Sl.No |Objectives
 -|-
-01    |Machine should sort the objects with respect to shape,size and colour.
-02    |Machine should be affordable i.e(less maintenance,less initial cost).
+01    |Machine should be versatile.
+02    |Machine should be portable.
 03    |Machine should be user friendly i.e(convenient,user should be free to choose sorting option).
 04    |Machine should be made safe i.e(use of non-toxic material,comparted).
 
@@ -59,21 +59,21 @@ Sl.No |Objectives
 
 _Priority among various objectives is set through a technique called Pairwise Comparison Chart_
 
-Objectives     |Sorting of objects|User Friendly|Safety|Cost Efficient| Total |
+Objectives     |versatility|User Friendly|Safety|Portable| Total |
 -|-|-|-|-|-|
-Sorting of objects| ****              |  1           |  1    |       1       |      3 |
+versatility| ****              |  1           |  1    |       1       |      3 |
 User Friendly     | 0             |  ****           |  0    |    0          |     0  |
 Safety            |    0           |    1         |  ****    |      1        |     2  |
-Cost Efficient    |    0           |     1        |  0    |       ****       | 1      |
+Portable    |    0           |     1        |  0    |       ****       | 1      |
 
 
 _Rank the objectives in order of decreasing value of importance and the list is_
 
-1.The machine should make the  proper sorting of objects. 
+1.The machine should be versatile. 
 
 2.The machine should take the safety into accordance.
 
-3.The machine should be cost efficient.
+3.The machine should be portable.
 
 4.The machine should be user friendly.
 
@@ -85,22 +85,26 @@ The machine should be designed in such a way that it should sort the objects tak
 
 ****Identify constraints****
 
-1.The machine should sort the objects with respect to shape.
+1.The machine should sort the objects with respect to shape(triangle and square).
 
-2.The machine should sort the objects in accordance with the colour.
+2.The machine should sort the objects in accordance with the colour(2 colours).
 
-3.The number of objects the machine sorts in a minute must at least be 5.
+3.The size of the object to be sorted(3-4 cm).
+
+4.The weight of the machine should not exceed 10 kg.
 
 Problem definition version 1.2
-The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the minimum number of objects the machine sorts in a minute should be 5.
+The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the weight of the machine should not exceed 10 kg .
 
 ****Identify functions****
 
 1.It should allow  to choose from different options including automatic or manual.
 
-2.At least 5 objects should be sorted in a minute.
+2.The machine should sort the objects  with respect to shape ,size and colour.
 
-3.The components of the machine should be covered in a hard case so that there is no danger of exposure.  
+3.The components of the machine should be covered in a hard case so that there is no danger of exposure.
+  
+4.the sorting of the objects should be fast.
 
 Problem definition version 1.3
 
