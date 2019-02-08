@@ -96,7 +96,7 @@ The machine should sort the objects in accordance with the shape[triangle,square
 
 ****Identify functions****
 
-1.It should allow the to choose from different options including automatic or manual.
+1.It should allow  to choose from different options including automatic or manual.
 
 2.At least 5 objects should be sorted in a minute.
 
