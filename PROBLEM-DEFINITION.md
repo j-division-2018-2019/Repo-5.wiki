@@ -25,14 +25,15 @@ Asking question is an integral part of the entire information and helps designer
 3.How much of efficiency do you expect? ||**Establish client's objectives**
 4.Should the machine be,manual or automatic?| Manual       |
 5.On what characteristics of the object sorting is to be done?|Shape,size and color|
-6.How many colors of objects are to be sorted?|    Two |
-7.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30-g|**Identify constraints**
-8.How many different shapes of objects need to be sorted?|Two | 
-9.How should the sorting machine interact with the user?|It should have necessary option to choose|
-10.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
-11.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
-12.How long should the machine work continuously?|2 Hours
-13.Should the machine give indication after sorting?|Yes
+6.How are the users of the machines?|Play home teachers
+7.How many colors of objects are to be sorted?|    Two |
+8.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30-g|**Identify constraints**
+9.How many different shapes of objects need to be sorted?|Two | 
+10.How should the sorting machine interact with the user?|It should have necessary option to choose|
+11.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
+12.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
+13.How long should the machine work continuously?|2 Hours
+14.Should the machine give indication after sorting?|Yes
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -42,10 +43,10 @@ Asking question is an integral part of the entire information and helps designer
 -|-
 1.What kind of objects  should be sorted           |The object to be sorted should to be solid
 2.What type of objects should be sorted            |The shape of the object should be either triangle or square 
-3.The machine should be portable                   |The weight of the machine should be 10 kg
+3.The machine should be portable                   |The weight of the machine should be 5 kg
 4.What should be the cost of completing the product|The cost of the machine should lie within the range of 4000
 5.Tendency to sort the objects based on the colour |The machine should sort objects of two colours
-
+6.Who are the users?                               |Play home teachers.
 ## Clients objectives
 
 Sl.No |Objectives
@@ -91,10 +92,10 @@ The machine should be designed in such a way that it should sort the objects tak
 
 3.The size of the object to be sorted(3-4 cm).
 
-4.The weight of the machine should not exceed 10 kg.
+4.The weight of the machine should not exceed 5 kg.
 
 Problem definition version 1.2
-The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the weight of the machine should not exceed 10 kg .
+The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the weight of the machine should not exceed 5 kg,it should also give indication after sorting through a buzzer .
 
 ****Identify functions****
 
