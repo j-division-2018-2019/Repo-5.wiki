@@ -43,7 +43,7 @@ Asking question is an integral part of the entire information and helps designer
 1.What kind of objects  should be sorted           |The object to be sorted should to be solid
 2.What type of objects should be sorted            |The shape of the object should be either triangle or square 
 3.The machine should be portable                   |The weight of the machine should be 10 kg
-4.What should be the cost of completing the product|The cost of the machine should lie within the range of 
+4.What should be the cost of completing the product|The cost of the machine should lie within the range of 4000
 5.Tendency to sort the objects based on the colour |The machine should sort objects of two colours
 
 ## Clients objectives
