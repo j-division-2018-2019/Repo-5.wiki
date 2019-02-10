@@ -34,6 +34,8 @@ Asking question is an integral part of the entire information and helps designer
 12.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
 13.How long should the machine work continuously?|2 Hours
 14.Should the machine give indication after sorting?|Yes
+15.Where should the toys be placed after sorting?|Should be placed in their respective color containers
+16.do you want machine to notify the number of toys sorted?|Yes
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -105,13 +107,15 @@ The machine should sort the objects in accordance with the shape[triangle,square
 
 3.The components of the machine should be covered in a hard case so that there is no danger of exposure.
   
-4.the sorting of the objects should be fast.
+4.The sorting of the objects should be fast.
 
-5.How long should the machine work continuously?
+5.After sensing,toys should be placed in respective color or shape container.
+
+6.Machine should notify about the number of toys sorted. 
 
 Problem definition version 1.3
 
- The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of # the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.
+ The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of # the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.Machine should notify about the number of toys sorted and place the toys in respective color or shape container.
 
 
 
@@ -119,5 +123,5 @@ Problem definition version 1.3
 
 
 The machine should be designed in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the machine should notify the user through a buzzer.
-The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size.
+The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size.Machine should notify about the number of toys sorted and place the toys in respective color or shape container.
 
