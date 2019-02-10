@@ -32,7 +32,7 @@ Asking question is an integral part of the entire information and helps designer
 10.How should the sorting machine interact with the user?|It should have necessary option to choose|
 11.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
 12.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
-13.How long should the machine work continuously?|2 Hours
+13.Should the machine work automatic or manual?|automatic
 14.Should the machine give indication after sorting?|Yes
 15.Where should the toys be placed after sorting?|Should be placed in their respective color containers
 16.do you want machine to notify the number of toys sorted?|Yes
