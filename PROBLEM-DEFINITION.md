@@ -1,8 +1,8 @@
 **Phase 1 : Problem definition**
 
 
- The phase of Engineering Design has Clients need statement as input from which design objectives, matrics and constraints has be derived resulting to revised problem defination.
-The revised Problem defination need to make clear of what is **must** in a design? What is **should**? and what is an  
+ The phase of Engineering Design has Clients need statement as input from which design objectives, matrics and constraints has be derived resulting to revised problem definition.
+The revised Problem definition need to make clear of what is **must** in a design? What is **should**? and what is an  
 ****optional feature**** in a design?
 
 In order to understand what client wants the designer needs to do the following
@@ -30,12 +30,14 @@ Asking question is an integral part of the entire information and helps designer
 8.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30-g|**Identify constraints**
 9.How many different shapes of objects need to be sorted?|Two | 
 10.How should the sorting machine interact with the user?|It should have necessary option to choose|
-11.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
-12.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
-13.Should the machine work automatic or manual?|automatic
-14.Should the machine give indication after sorting?|Yes
-15.Where should the toys be placed after sorting?|Should be placed in their respective color containers
-16.do you want machine to notify the number of toys sorted?|Yes
+11.What is the maximum time for which machine should work continuously?|It should work for 3 hours continuously|
+12.In how many days the machine should be prepared?|machine should be prepared within 2 months|
+13.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
+14.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
+15.Should the machine work automatic or manual?|automatic
+16.Should the machine give indication after sorting?|Yes
+17.Where should the toys be placed after sorting?|Should be placed in their respective color containers
+18.Do you want machine to notify the number of toys sorted?|Yes
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -53,7 +55,7 @@ Asking question is an integral part of the entire information and helps designer
 
 Sl.No |Objectives
 -|-
-01    |Machine should be versatile.
+01    |Machine should be versatile in sorting of toys with respect to shape ,size and color.
 02    |Machine should be portable.
 03    |Machine should be user friendly i.e(convenient,user should be free to choose sorting option).
 04    |Machine should be made safe i.e(use of non-toxic material,comparted).
@@ -62,9 +64,9 @@ Sl.No |Objectives
 
 _Priority among various objectives is set through a technique called Pairwise Comparison Chart_
 
-Objectives     |versatility|User Friendly|Safety|Portable| Total |
+Objectives     |versatility in sorting|User Friendly|Safety|Portable| Total |
 -|-|-|-|-|-|
-versatility| ****              |  1           |  1    |       1       |      3 |
+versatility in sorting| ****              |  1           |  1    |       1       |      3 |
 User Friendly     | 0             |  ****           |  0    |    0          |     0  |
 Safety            |    0           |    1         |  ****    |      1        |     2  |
 Portable    |    0           |     1        |  0    |       ****       | 1      |
@@ -72,7 +74,7 @@ Portable    |    0           |     1        |  0    |       ****       | 1      
 
 _Rank the objectives in order of decreasing value of importance and the list is_
 
-1.The machine should be versatile. 
+1.The machine should be versatile in sorting of toys. 
 
 2.The machine should take the safety into accordance.
 
@@ -84,20 +86,26 @@ _Rank the objectives in order of decreasing value of importance and the list is_
 
 Problem definition version 1.1
 
-The machine should be designed in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.
+Design a machine in such a way that it should sort the objects taking in accordance the shape ,size and the color of the object and the machine should be user-friendly,affordable and convenient to use.
 
 ****Identify constraints****
 
-1.The machine should sort the objects with respect to shape(triangle and square).
+1.The machine should sort the objects of triangular and square shape.
 
-2.The machine should sort the objects in accordance with the colour(2 colours).
+2.The machine should sort the objects in accordance with the 2 color.
 
-3.The size of the object to be sorted(3-4 cm).
+3.The weight of the object to be sorted should be from 20g to 30g.
 
-4.The weight of the machine should not exceed 5 kg.
+4.Width of the object to be sorted is 5 to 6cm.
+
+5.The weight of the machine should not exceed 5 kg.
+
+6.Machine should work for maximum 3 hours continuously.
+
+7.Machine should be prepared in 2 months
 
 Problem definition version 1.2
-The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the weight of the machine should not exceed 5 kg,it should also give indication after sorting through a buzzer .
+Design a machine that should sort the objects of triangular and square shape,2 colors and the width of the object to be sorted is 5-6cm,weight of the object to be sorted is 20-30g and the weight of the machine should not exceed 5 kg,it should work for maximum 3 hours continuously and should be prepared in 2 months.
 
 ****Identify functions****
 
@@ -115,13 +123,13 @@ The machine should sort the objects in accordance with the shape[triangle,square
 
 Problem definition version 1.3
 
- The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of # the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.Machine should notify about the number of toys sorted and place the toys in respective color or shape container.
+ Design a machine that should provide different options such as automatic or manual,the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.It should notify about the number of toys sorted and place the toys in respective color or shape container.It should indicate by buzzer after sorting.
 
 
 
 ## Problem defination
 
 
-The machine should be designed in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.The machine should sort the objects in accordance with the shape[triangle,square] ,colour[2 colours] and the size of the object sorted [3-4 cm] and the machine should notify the user through a buzzer.
-The machine should be user-friendly(it should provide different options such as automatic or manual),the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size.Machine should notify about the number of toys sorted and place the toys in respective color or shape container.
+Design a machine in such a way that it should sort the objects taking in accordance the shape ,size and the colour of the object and the machine should be user-friendly,affordable and convenient to use.It should sort the objects of triangular and square shape ,2 colors and the width of the object to be sorted should be 5-6cm,weight of the object to be sorted is 20-30g and the weight of the machine should not exceed 5 kg,it should work for maximum 3 hours continuously and should be prepared in 2 months.
+The machine should be provide different options such as automatic or manual,the compartment of the sorting machine should be covered and the machine should sort the objects with respect to the shape,size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.It should notify about the number of toys sorted and place the toys in respective color or shape container.It should indicate by buzzer after sorting.
 
