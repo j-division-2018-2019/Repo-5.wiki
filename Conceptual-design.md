@@ -1,3 +1,13 @@
+## LIST OF MAIN FUNCTIONS
+
+1.Calculating the number of toys received.
+
+2.Sensing of toys.
+
+3.Counting the sensed number of toys.
+
+4.Placing the sensed toy to respective container.
+
 ## Sorting And Dispensing
 
 
@@ -22,3 +32,5 @@ Number of toys|Storing the number of toys
 _|verifying the number of toys
 _|Counting the number of toys
 _|Calculation of sensed toys
+
+
