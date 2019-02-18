@@ -1,25 +1,25 @@
 ## LIST OF MAIN FUNCTIONS
 
-1.Calculating the number of toys received.
+1.Sensing of toys with respect to shape and color.
 
-2.Sensing of toys.
+2.Sorting of toys.
 
-3.Counting the sensed number of toys.
+3.Dispensing of toys to respective container.
 
-4.Placing the sensed toy to respective container.
+4.Notifying after sorting.
 
 ## Sorting And Dispensing
 
 
 User Interaction|System Behavior
 -|-
-Toys|Accepting and checking the toys
+Toys|Accepting the toys
 _|Sensing of toys
 _|Verification and accessing the toys 
 _|Sensing w.r.t color 
 _|Sensing w.r.t shape
 _|Sorting and dispensing toys
-Sorting according to shape and color|Storing the data 
+Whether Sorting according to shape and color|Storing the data 
 _|Verification and Accessing the toys
 _|Sensing w.r.t color
 _|Sensing w.r.t shape
@@ -32,5 +32,8 @@ Number of toys|Storing the number of toys
 _|verifying the number of toys
 _|Counting the number of toys
 _|Calculation of sensed toys
+
+
+# Glass Box Representation
 
 
