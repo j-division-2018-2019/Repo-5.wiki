@@ -35,6 +35,9 @@ User Interaction|System Behavior
 Toys|Placing the toys in the respective container.
 _|notifying with buzzer after sorting.
 
+# Functional Tree
+
+![](https://drive.google.com/uc?id=0B3WNEdwzxKIeMzFjSVNwT2V3X21RYTVFNEdFSmYxVEg4RWdj)
 
 # Glass Box Representation
 
