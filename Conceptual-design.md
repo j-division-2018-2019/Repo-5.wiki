@@ -1,6 +1,6 @@
 # Black box
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIedGhHS1RmQkQtV2lTci16V1hJbTRrN1I0RGtn)
+![](https://drive.google.com/uc?id=0B8jLZAB_UFj1YjdOajVTUHpWM1hyWjNEa0VGYXVUNFBCMllz)
 
 ## LIST OF MAIN FUNCTIONS
 
@@ -38,14 +38,24 @@ _|notifying with buzzer after sorting.
 
 # Functional Tree
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeMzFjSVNwT2V3X21RYTVFNEdFSmYxVEg4RWdj)
+![](https://drive.google.com/uc?id=0B8jLZAB_UFj1R1FPcnE3Y3drYnZvS2N6aTJQYWhpZ3RfZHNN)
 
 # Glass Box Representation
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeYXRLcHhlZksyM0lDTWxnYWF2Sm5QcmZtbnc0)
-
+![](https://drive.google.com/uc?id=0B8jLZAB_UFj1eXlzRGhiN0ZPZXI0WERIMEtWWmUxYTRZNUpF)
 
 # Morphological table
+
+functions|Mean 1|Mean 2|Mean 3|
+-|-|-|-|
+Energy input|battery|dc supply through adapter|
+Sorting of toys|ultrasonic sensor|infrared sensor|color sensor|
+Picking and dropping|robotic arm|hook|vertical platform|
+Movement|conveyor belt|rope robot|slide|-|
+Indication|led|buzzer|beep|-|
+
+
+![](https://drive.google.com/uc?id=0B3WNEdwzxKIeSFEtN1pXOTlJTk9ZWHkyMU9mNXYxbFN3TkVn)
 
 ![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeWGxqbUZQbUhVNjBrQWV6THI3ajFLTU40emV3)
 
