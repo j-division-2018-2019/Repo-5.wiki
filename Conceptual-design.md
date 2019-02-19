@@ -43,6 +43,14 @@ _|notifying with buzzer after sorting.
 
 ![](https://drive.google.com/uc?id=0B3WNEdwzxKIeYXRLcHhlZksyM0lDTWxnYWF2Sm5QcmZtbnc0)
 
+
+# Morphological table
+
+
+![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeWGxqbUZQbUhVNjBrQWV6THI3ajFLTU40emV3)
+
+![](https://drive.google.com/uc?id=0B3WNEdwzxKIeUXNxWlVUWEtPcGpWYnB3RWhMaUhlcGhqdzQw)
+
 # Conceptual Designs
 
 ## Design 1
@@ -51,12 +59,13 @@ _|notifying with buzzer after sorting.
 
 ## Design 2
 
-![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeRE1sb0pDOTZIWF8wdms5NElSall4MTZPeUNF)
+![](https://drive.google.com/uc?id=0B3WNEdwzxKIeTDJzcThlenNuUlV4WGVUQ3pVdnNjTW9ERXU4)
 
 ## Design 3
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeQXJRSGdZOFpBRWg3bVJPN09pTGxMNldEQ1lB)
+![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeRE1sb0pDOTZIWF8wdms5NElSall4MTZPeUNF)
+
 
 ## Design 4
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeTDJzcThlenNuUlV4WGVUQ3pVdnNjTW9ERXU4)
+![](https://drive.google.com/uc?id=0B3WNEdwzxKIeQXJRSGdZOFpBRWg3bVJPN09pTGxMNldEQ1lB)
