@@ -42,7 +42,7 @@ _|notifying with buzzer after sorting.
 
 # Glass Box Representation
 
-![](https://drive.google.com/uc?id=0B8jLZAB_UFj1eXlzRGhiN0ZPZXI0WERIMEtWWmUxYTRZNUpF)
+![](https://drive.google.com/uc?id=1JGDcgnSBF9Q2rOKW1sAyYr66wuQl0syG)
 
 # Morphological table
 
