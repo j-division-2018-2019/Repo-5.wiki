@@ -54,13 +54,6 @@ Picking and dropping|robotic arm|hook|vertical platform|
 Movement|conveyor belt|rope robot|slide|-|
 Indication|led|buzzer|beep|-|
 
-
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeSFEtN1pXOTlJTk9ZWHkyMU9mNXYxbFN3TkVn)
-
-![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeWGxqbUZQbUhVNjBrQWV6THI3ajFLTU40emV3)
-
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeUXNxWlVUWEtPcGpWYnB3RWhMaUhlcGhqdzQw)
-
 # Conceptual Designs
 
 ## Design 1
