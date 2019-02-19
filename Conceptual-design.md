@@ -1,4 +1,5 @@
 # Black box
+
 ![](https://drive.google.com/uc?id=0B3WNEdwzxKIedGhHS1RmQkQtV2lTci16V1hJbTRrN1I0RGtn)
 
 ## LIST OF MAIN FUNCTIONS
@@ -45,7 +46,6 @@ _|notifying with buzzer after sorting.
 
 
 # Morphological table
-
 
 ![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeWGxqbUZQbUhVNjBrQWV6THI3ajFLTU40emV3)
 
