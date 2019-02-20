@@ -14,21 +14,17 @@
 
 ## Storing Unit
 
-
 User Interaction|System Behavior
 -|-
-Toys|Accepting the toys
-_|Checking the shape and size of toys
-_|Notifying with buzzer if size or shape does not match.
-Whether Sorting according to shape and color|Storing the data 
-_|Verification and accessing the data
+lego object|store the lego objects
+_|movement of lego objects 
 
 ## Sorting Unit   
 User Interaction|System behavior
 -|-
-Toys|Sensing of toys with respect to shape
-_|Sensing of toys with respect to color
-_|Transporting the sensed toys by means of conveyer belt or any.
+lego objects|Sorting of lego objects with respect to shape
+_|Transporting the lego objects to color sensing part by means of conveyer belt or any.
+_|Sensing and sorting lego ojects w.r.t color.
 
 ## Dispensing and notifying Unit 
 User Interaction|System Behavior
