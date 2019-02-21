@@ -1,14 +1,14 @@
 # Black box
 
-![](https://drive.google.com/uc?id=0B8jLZAB_UFj1YjdOajVTUHpWM1hyWjNEa0VGYXVUNFBCMllz)
+![](https://drive.google.com/uc?id=1-k20ndYRlu6f_vHjp6kph3zQ6Vb_Qb7U)
 
 ## LIST OF MAIN FUNCTIONS
 
-1.Sensing of toys with respect to shape and color.
+1.Sorting of toys w.r.t shape
 
-2.Sorting of toys.
+2.Sensing of toys w.r.t color
 
-3.Dispensing of toys to respective container.
+3.Sorting and Dispensing of toys to respective color container.
 
 4.Notifying after sorting.
 
@@ -38,7 +38,7 @@ _|notifying with buzzer after sorting.
 
 # Glass Box Representation
 
-![](https://drive.google.com/uc?id=1-k20ndYRlu6f_vHjp6kph3zQ6Vb_Qb7U)
+![](https://drive.google.com/uc?id=1Agj3kRAs0Dq4o9L74TO45SMLZ2BFngTy)
 
 # Morphological table
 
