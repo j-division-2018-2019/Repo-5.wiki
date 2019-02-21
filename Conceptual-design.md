@@ -29,7 +29,7 @@ _|Sensing and sorting lego ojects w.r.t color.
 ## Dispensing and notifying Unit 
 User Interaction|System Behavior
 -|-
-Toys|Placing the toys in the respective container.
+lego objects|Placing the toys in the respective container.
 _|notifying with buzzer after sorting.
 
 # Functional Tree
@@ -38,7 +38,7 @@ _|notifying with buzzer after sorting.
 
 # Glass Box Representation
 
-![](https://drive.google.com/uc?id=1JGDcgnSBF9Q2rOKW1sAyYr66wuQl0syG)
+![](https://drive.google.com/uc?id=1-k20ndYRlu6f_vHjp6kph3zQ6Vb_Qb7U)
 
 # Morphological table
 
