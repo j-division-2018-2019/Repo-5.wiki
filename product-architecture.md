@@ -1,5 +1,4 @@
 
-
 ## Weights Assigned To Priortised Objectives
 
 Objectives|Weightage
@@ -65,6 +64,42 @@ Versatility| | |
 Safe| | |
 Cost Effective| | |
 Speed| | |
+
+## Selected Design
+
+Spatial Interaction:
+
+Sub System 1| | |
+-|-|-|
+ |Sub System 2|Sub System 3|
+1| | |
+ | | |
+ | | |
+ | | |
+
+## Selected Design
+
+Spatial Interaction:
+
+Sub System 1| | |
+-|-|-|
+ |Sub System 2|Sub System 3|
+1| | |
+ | | |
+ | | |
+ | | |
+
+## Selected Design
+
+Spatial Interaction:
+
+Sub System 1| | |
+-|-|-|
+ |Sub System 2|Sub System 3|
+1| | |
+ | | |
+ | | |
+ | | |
 
 ## Selected Design
 
