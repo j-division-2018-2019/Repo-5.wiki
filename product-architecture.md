@@ -3,11 +3,11 @@
 
 Objectives|Weightage
 -|-
-Versatility| 8
-User friendly|7
-Safe|6
-Cost effective|5
+User friendly| 8
+Versitality|7
 Speed|6
+Cost effective|5
+Safe|6
 
 
 ## PUGH Chart
