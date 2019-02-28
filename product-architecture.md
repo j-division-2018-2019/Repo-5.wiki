@@ -3,11 +3,11 @@
 
 Objectives|Weightage
 -|-
-Versatility|
-User friendly|
-Safe|
-Cost effective|
-Speed|
+Versatility| 8
+User friendly|7
+Safe|6
+Cost effective|5
+Speed|6
 
 
 ## PUGH Chart
@@ -69,46 +69,26 @@ Speed| | |
 
 Spatial Interaction:
 
-Sub System 1| | |
--|-|-|
- |Sub System 2|Sub System 3|
-1| | |
- | | |
- | | |
- | | |
+Sub System 1         |            |            |
+-|-|-|          
+-|Sub System 2|Sub System 3|
+Energy Interaction   |           |            |
+Data Interaction     |           |            |
+Material Interaction |           |            |
+Spatial Interaction  |           |            |
+ 
+Sub System 2         |            |            |
+-|-|-|          
+-|Sub System 1|Sub System 3|
+Energy Interaction   |           |            |
+Data Interaction     |           |            |
+Material Interaction |           |            |
+Spatial Interaction  |           |            |
 
-## Selected Design
-
-Spatial Interaction:
-
-Sub System 1| | |
--|-|-|
- |Sub System 2|Sub System 3|
-1| | |
- | | |
- | | |
- | | |
-
-## Selected Design
-
-Spatial Interaction:
-
-Sub System 1| | |
--|-|-|
- |Sub System 2|Sub System 3|
-1| | |
- | | |
- | | |
- | | |
-
-## Selected Design
-
-Spatial Interaction:
-
-Sub System 1| | |
--|-|-|
- |Sub System 2|Sub System 3|
-1| | |
- | | |
- | | |
- | | |
+Sub System 3         |            |            |
+-|-|-|          
+-|Sub System 1|Sub System 2|
+Energy Interaction   |           |            |
+Data Interaction     |           |            |
+Material Interaction |           |            |
+Spatial Interaction  |           |            |
