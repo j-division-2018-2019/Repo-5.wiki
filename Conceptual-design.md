@@ -54,17 +54,17 @@ Indication|led|buzzer|beep|-|
 
 ## Design 1
 
-![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeWGhkNlVQS0xJLUVrWXFGTEVSbXRQOTF6ZWJn)
+![]( https://drive.google.com/uc?id=1vvCMi5u71xDlp84sGiHXyVIZQqp7l0SQ)
 
 ## Design 2
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeTDJzcThlenNuUlV4WGVUQ3pVdnNjTW9ERXU4)
+![](https://drive.google.com/uc?id=1Oe6LkPiOVfyLWiHtJuViBQQWvlgbKOfM)
 
 ## Design 3
 
-![]( https://drive.google.com/uc?id=0B3WNEdwzxKIeRE1sb0pDOTZIWF8wdms5NElSall4MTZPeUNF)
+![]( https://drive.google.com/uc?id=11dhEO-2W86XVoG8GruYj05Fu6zx-HjVu)
 
 
 ## Design 4
 
-![](https://drive.google.com/uc?id=0B3WNEdwzxKIeQXJRSGdZOFpBRWg3bVJPN09pTGxMNldEQ1lB)
+![](https://drive.google.com/uc?id=1TXq7E1Eo5fNmsvl1bd_FMQ-P_UdFjORa)
