@@ -67,30 +67,35 @@ Rugged|-1|Movement of cap is very smooth and machine cannot be used rough and to
 Cost Effective|-1|To build vibratory and rotary feeder,it costs  high|
 Safe|+1|there is no damage to caps in this system,caps cannot stuck in between |
 
-## Selected Design
+## Selected Design is Design idea1
+
+Identified sub system list
+1.Individual droping of cap.
+2.Sorting by size.
+3.color sensing and notifying
 
 Spatial Interaction:
 
 Sub System 1         |            |            |
 -|-|-|          
 -|Sub System 2|Sub System 3|
-Energy Interaction   |         |            |
-Data Interaction     |         |            |
-Material Interaction |         |            |
-Spatial Interaction  |         |            |
+Energy Interaction   |   0     |     0      |
+Data Interaction     |   0     |      1     |
+Material Interaction |   1     |     1      |
+Spatial Interaction  |    1    |      0     |
  
 Sub System 2         |            |            |
 -|-|-|          
 -|Sub System 1|Sub System 3|
-Energy Interaction   |           |            |
-Data Interaction     |           |            |
-Material Interaction |           |            |
-Spatial Interaction  |           |            |
+Energy Interaction   |     0     |      1     |
+Data Interaction     |     0     |      1     |
+Material Interaction |     1     |      0     |
+Spatial Interaction  |     1     |      0     |
 
 Sub System 3         |            |            |
 -|-|-|          
 -|Sub System 1|Sub System 2|
-Energy Interaction   |           |            |
-Data Interaction     |           |            |
-Material Interaction |           |            |
-Spatial Interaction  |           |            |
+Energy Interaction   |      0    |     0      |
+Data Interaction     |      1    |     1      |
+Material Interaction |      0    |     1      |
+Spatial Interaction  |      0    |     1      |
