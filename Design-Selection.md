@@ -69,7 +69,8 @@ Safe|+1|there is no damage to caps in this system,caps cannot stuck in between |
 
 ## Selected Design is Design idea1
 
-Identified sub system list
+### Identified sub system list
+
 1.Individual droping of cap.
 2.Sorting by size.
 3.color sensing and notifying
