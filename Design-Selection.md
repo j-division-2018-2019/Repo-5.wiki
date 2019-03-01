@@ -74,10 +74,10 @@ Spatial Interaction:
 Sub System 1         |            |            |
 -|-|-|          
 -|Sub System 2|Sub System 3|
-Energy Interaction   |           |            |
-Data Interaction     |           |            |
-Material Interaction |           |            |
-Spatial Interaction  |           |            |
+Energy Interaction   |      0     |        0    |
+Data Interaction     |      1     |   0         |
+Material Interaction |      1     |   0         |
+Spatial Interaction  |       1    |  0          |
  
 Sub System 2         |            |            |
 -|-|-|          
