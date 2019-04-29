@@ -4,11 +4,11 @@
 
 ## LIST OF MAIN FUNCTIONS
 
-1.Sorting of toys w.r.t size
+1.Sorting of caps w.r.t size
 
-2.Sensing of toys w.r.t color
+2.Sensing of caps w.r.t color
 
-3.Sorting and Dispensing of toys to respective color container.
+3.Sorting and Dispensing of caps to respective color container.
 
 
 
