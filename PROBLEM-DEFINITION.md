@@ -20,11 +20,11 @@ Asking question is an integral part of the entire information and helps designer
 
 **Questions such as**|Answers|**This question helps the designer to**
 -|-|-
-1.What kind of material is to be sorted?|Solid toys and balls |
+1.What kind of material is to be sorted?|Solid caps|
 2.What should be the cost of completing the project?|3000-rs to 4000-rs   |
 3.How much of efficiency do you expect? ||**Establish client's objectives**
 4.Should the machine be,manual or automatic?| Manual       |
-5.On what characteristics of the object sorting is to be done?|Shape,size and color|
+5.On what characteristics of the object sorting is to be done?|size and color|
 6.How are the users of the machines?|Play home teachers
 7.How many colors of objects are to be sorted?|    Two |
 8.What is the minimum size and weight of object to be sorted?|Maximum  thickness is 5cm and weight should less than 30-g|**Identify constraints**
@@ -32,12 +32,11 @@ Asking question is an integral part of the entire information and helps designer
 10.How should the sorting machine interact with the user?|It should have necessary option to choose|
 11.What is the maximum time for which machine should work continuously?|It should work for 3 hours continuously|
 12.In how many days the machine should be prepared?|machine should be prepared within 2 months|
-13.How many objects are to be sorted in a given time?|At-least 5 toys in a minute|**Establish functions**
+13.How many objects are to be sorted in a given time?|At-least 5 caps in a minute|**Establish functions**
 14.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
 15.Should the machine work automatic or manual?|automatic
-16.Should the machine give indication after sorting?|Yes
-17.Where should the toys be placed after sorting?|Should be placed in their respective color containers
-18.Do you want machine to notify the number of toys sorted?|Yes
+16.Where should the toys be placed after sorting?|Should be placed in their respective color containers
+18.Do you want machine to notify the number of toys sorted?|No
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -50,7 +49,7 @@ Asking question is an integral part of the entire information and helps designer
 3.The machine should be portable                   |The weight of the machine should be 5 kg
 4.What should be the cost of completing the product|The cost of the machine should lie within the range of 4000
 5.Tendency to sort the objects based on the colour |The machine should sort objects of two colours
-6.Who are the users?                               |Play home teachers.
+6.Who are the users?                               |
 ## Clients objectives
 
 Sl.No |Objectives
@@ -90,13 +89,13 @@ Design a machine in such a way that it should sort the objects taking in accorda
 
 ****Identify constraints****
 
-1.The machine should sort the objects of triangular and square shape.
+1.The machine should sort the objects of circular shape.
 
 2.The machine should sort the objects in accordance with the 2 color.
 
 3.The weight of the object to be sorted should be from 20g to 30g.
 
-4.Width of the object to be sorted is 5 to 6cm.
+4.Width of the object to be sorted is 3 to 4cm.
 
 5.The weight of the machine should not exceed 5 kg.
 
@@ -105,7 +104,7 @@ Design a machine in such a way that it should sort the objects taking in accorda
 7.Machine should be prepared in 2 months
 
 Problem definition version 1.2
-Design a machine that should sort the objects of triangular and square shape,2 colors and the width of the object to be sorted is 5-6cm,weight of the object to be sorted is 20-30g and the weight of the machine should not exceed 5 kg,it should work for maximum 3 hours continuously and should be prepared in 2 months.
+Design a machine that should sort the objects of circular shape,2 colors and the width of the object to be sorted is 3-4m,weight of the object to be sorted is 20-30g and the weight of the machine should not exceed 5 kg,it should work for maximum 3 hours continuously and should be prepared in 2 months.
 
 ****Identify functions****
 
