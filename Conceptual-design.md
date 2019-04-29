@@ -4,33 +4,33 @@
 
 ## LIST OF MAIN FUNCTIONS
 
-1.Sorting of toys w.r.t shape
+1.Sorting of toys w.r.t size
 
 2.Sensing of toys w.r.t color
 
 3.Sorting and Dispensing of toys to respective color container.
 
-4.Notifying after sorting.
+
 
 ## Storing Unit
 
 User Interaction|System Behavior
 -|-
-lego object|store the lego objects
-_|movement of lego objects 
+caps|store the caps
+_|movement of caps
 
 ## Sorting Unit   
 User Interaction|System behavior
 -|-
-lego objects|Sorting of lego objects with respect to shape
-_|Transporting the lego objects to color sensing part by means of conveyer belt or any.
-_|Sensing and sorting lego ojects w.r.t color.
+caps|Sorting of caps with respect to size
+_|Transporting the caps to color sensing part by means of rocker or any.
+_|Sensing and sorting caps w.r.t color.
 
 ## Dispensing and notifying Unit 
 User Interaction|System Behavior
 -|-
-lego objects|Placing the toys in the respective container.
-_|notifying with buzzer after sorting.
+caps|Placing the caps in the respective container.
+
 
 # Functional Tree
 
@@ -45,7 +45,7 @@ _|notifying with buzzer after sorting.
 functions|Mean 1|Mean 2|Mean 3|
 -|-|-|-|
 Energy input|battery|dc supply through adapter|
-Sorting of toys|ultrasonic sensor|infrared sensor|color sensor|
+Sorting of caps|ultrasonic sensor|infrared sensor|color sensor|
 Picking and dropping|robotic arm|hook|vertical platform|
 Movement|conveyor belt|rope robot|slide|-|
 Indication|led|buzzer|beep|-|
