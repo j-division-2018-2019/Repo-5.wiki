@@ -58,13 +58,12 @@ Now you can demand for more quality output in our X sort series color sorters. T
 
 8.Stepper Motor with Drivers.
 
-9.Potentiometer 10K
 
 Sl.No|Component Name|Mechanism|Link
 -|-|-|-|
 1.|Arduino UNO+Cable| Can receive WiFi messages, also can trigger the Steeper motor and many other operations| https://www.youtube.com/watch?v=4dXC9XrZT1Q
 2.|IR Sensor|Used to indicate and receive the IR signals sent by any IR transmitter |https://www.youtube.com/watch?v=bGI3vpt5kNk
-3.|60 or 30 RPM DC motor|Used convert electrical energy to mechanical energy at required speed|
+3.|3.5 RPM DC motor|Used convert electrical energy to mechanical energy at required speed|
 4.|2 Channel relay|it controls the system by low power signal |https://www.youtube.com/watch?v=PwF_IoEzEQ8
 5.|Bread-Board 440pts|A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows |https://www.techwalla.com/articles/the-functions-of-a-breadboard
 6.|Toy servo SG90|It uses feedback position to control its multiple servo motors|
