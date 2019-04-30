@@ -36,7 +36,7 @@ Asking question is an integral part of the entire information and helps designer
 14.What kind of safety is expected?|It should be non-toxic,fully covered and comparted|
 15.Should the machine work automatic or manual?|automatic
 16.Where should the toys be placed after sorting?|Should be placed in their respective color containers
-18.Do you want machine to notify the number of toys sorted?|No
+18.Do you want machine to notify the number of caps sorted?|No
 
 ## Information through basic survey and customer requirements and arrive at requirements.
 
@@ -54,7 +54,7 @@ Asking question is an integral part of the entire information and helps designer
 
 Sl.No |Objectives
 -|-
-01    |Machine should be versatile in sorting of toys with respect to shape ,size and color.
+01    |Machine should be versatile in sorting of caps with respect to size and color.
 02    |Machine should be portable.
 03    |Machine should be user friendly i.e(convenient,user should be free to choose sorting option).
 04    |Machine should be made safe i.e(use of non-toxic material,comparted).
@@ -73,7 +73,7 @@ Portable    |    0           |     1        |  0    |       ****       | 1      
 
 _Rank the objectives in order of decreasing value of importance and the list is_
 
-1.The machine should be versatile in sorting of toys. 
+1.The machine should be versatile in sorting of caps. 
 
 2.The machine should take the safety into accordance.
 
@@ -85,7 +85,7 @@ _Rank the objectives in order of decreasing value of importance and the list is_
 
 Problem definition version 1.1
 
-Design a machine in such a way that it should sort the objects taking in accordance the shape ,size and the color of the object and the machine should be user-friendly,affordable and convenient to use.
+Design a machine in such a way that it should sort the toys taking in accordance the size and the color of the object and the machine should be user-friendly,affordable and convenient to use.
 
 ****Identify constraints****
 
@@ -108,7 +108,7 @@ Design a machine that should sort the objects of circular shape,2 colors and the
 
 ****Identify functions****
 
-1.It should allow  to choose from different options like sorting according to shape and size.
+1.It should allow  to choose from different options like sorting according to size and color.
 
 2.The machine should give indication after sorting.
 
@@ -130,5 +130,4 @@ Problem definition version 1.3
 
 
 Design a machine in such a way that it should sort the bottle caps taking in accordance the size and the colour of the bottle caps and the machine should be user-friendly,affordable and efficient.It should sort the bottle caps of two different size,2 colors and the width of the bottle caps to be sorted should be 5-6cm,weight of the object to be sorted is 20-30g and the weight of the machine should not exceed 5 kg,it should work for maximum 3 hours continuously and should be prepared in 2 months.
-The machine should be provide different options such as automatic or manual,the compartment of the sorting machine should be covered and the machine should sort the bottle caps with respect to the size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.It should notify about the number of bottle caps sorted and place the toys in respective color or shape container.It should indicate by buzzer after sorting.
-
+The machine should be provide different options such as automatic or manual,the compartment of the sorting machine should be covered and the machine should sort the bottle caps with respect to the size and also the minimum number of objects to be sorted by the machine is 5 objects in a minute.It should notify about the number of bottle caps sorted and place the caps in respective color or shape container.
