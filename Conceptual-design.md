@@ -4,11 +4,9 @@
 
 ## LIST OF MAIN FUNCTIONS
 
-1.Sorting of caps w.r.t size
+1.Sensing of caps w.r.t color
 
-2.Sensing of caps w.r.t color
-
-3.Sorting and Dispensing of caps to respective color container.
+2.Sorting and Dispensing of caps to respective color container.
 
 
 
@@ -22,7 +20,7 @@ _|movement of caps
 ## Sorting Unit   
 User Interaction|System behavior
 -|-
-caps|Sorting of caps with respect to size
+caps|
 _|Transporting the caps to color sensing part by means of rocker or any.
 _|Sensing and sorting caps w.r.t color.
 
