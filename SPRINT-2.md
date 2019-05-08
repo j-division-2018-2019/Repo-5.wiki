@@ -10,3 +10,5 @@ Sprint 2 consists of color sensor which senses the color of cap in the geneva wh
 
 ### 3D DIAGRAM
 ![](https://drive.google.com/uc?id=12109cJiZP3bKQFOGrnAhBNaWKutN-Aqy)
+
+### PHYSICAL IMPLEMENTATION
