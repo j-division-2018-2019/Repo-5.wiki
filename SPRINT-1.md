@@ -9,3 +9,4 @@ Sprint 1 consist of geneva wheel which is rotated by 3.5 rpm motor through which
 ![](https://drive.google.com/uc?id=14ZPrffVOF-xZJBFF0kHoccD3CMv_YWSw)
 
 ### 3-D DESIGN
+![](https://drive.google.com/uc?id=12109cJiZP3bKQFOGrnAhBNaWKutN-Aqy)
